@@ -1,0 +1,27 @@
+server:
+  port: 8080
+
+knife4j:
+  enable: true
+  openapi:
+    title: aichat的文档
+#    description: "`我是测试`,**你知道吗**
+#    # aaa"
+#    email: xiaoymin@foxmail.com
+#    concat: 八一菜刀
+#    url: https://docs.xiaominfo.com
+#    version: v4.0
+#    license: Apache 2.0
+#    license-url: https://stackoverflow.com/
+#    terms-of-service-url: https://stackoverflow.com/
+    group:
+      default:
+        group-name: ai脑筋急转弯
+        api-rule: package
+        api-rule-resources:
+          - com.zjw.aichat.controller
+
+
+
+ai:
+  apiKey: 9cfbde80-4842-4417-84a6-42bfde040529
